@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Webpage with DOM</title>
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        #content{
+            font-size: 20px;
+            color: blue;
+            margin: 20px;
+        }
+
+        button{
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Dynamic Webpage Example</h1>
+
+<p id="content">Click the button to change this text.</p>
+
+<button onclick="changeContent()">Click Me</button>
+
+<script>
+function changeContent(){
+    document.getElementById("content").innerHTML =
+    "The content has been updated dynamically using JavaScript!";
+}
+</script>
+
+</body>
+</html>
